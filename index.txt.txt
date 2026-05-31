@@ -1,1 +1,2 @@
 trabajo de kraken de la clase control de versiones
+segunda linea modificando el archivo para la practica1
